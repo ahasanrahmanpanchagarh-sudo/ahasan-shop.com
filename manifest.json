@@ -1,0 +1,25 @@
+{
+  "name": "AHASAN Shop - VIP Online Store",
+  "short_name": "AHASAN Shop",
+  "description": "১০০% অরিজিনাল পণ্য ও দ্রুত হোম ডেলিভারি - AHASAN Shop",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#09090b",
+  "theme_color": "#09090b",
+  "icons": [
+    {
+      "src": "https://i.ibb.co.com/VcQZHVF0/file-00000000d93c8207a1fafccdc76b5f01.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "https://i.ibb.co.com/VcQZHVF0/file-00000000d93c8207a1fafccdc76b5f01.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
